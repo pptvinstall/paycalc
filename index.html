@@ -523,7 +523,6 @@ const SS_RATE  = 107.99 / STUB_GROSS;
 const MED_RATE = 25.26  / STUB_GROSS;
 
 function fmt(n) { return '$' + n.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g,','); }
-function fmtK(n) { return n >= 1000 ? '$' + (n/1000).toFixed(1) + 'k' : fmt(n); }
 
 function calcAll(reg, sv, hol) {
   const gross      = (reg + sv + hol) * RATE;
